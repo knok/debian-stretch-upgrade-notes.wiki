@@ -21,3 +21,8 @@
 * default-ssl.confを直接いじって証明書ファイルを設定していた
   * conffileのoverwriteではまる
   * 本来どう設定すべきか?
+
+## firefox-esr/selenium
+
+* 最新のseleniumはstretchのfirefox 52より新しい物を要求する
+  * selenium==2.53.2を使うことで解決
