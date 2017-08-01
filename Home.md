@@ -9,3 +9,9 @@
 (setq tls-program
  '("gnutls-cli --insecure --x509cafile %t -p %p %h"))
 ```
+
+## iproute2
+
+* メジャーバージョンが3から4に変わった
+  * 受け付ける書式が微妙に変わった
+  * 未解決
