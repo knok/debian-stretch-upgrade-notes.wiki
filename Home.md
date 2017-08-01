@@ -1,6 +1,6 @@
-= Debian strechアップグレードに伴う個人的ノート
+# Debian strechアップグレードに伴う個人的ノート
 
-== Wanderlust + SSL
+## Wanderlust + SSL
 
 * gnutlsを標準で使うようになった
   * tls-program変数で制御する
