@@ -4,7 +4,7 @@
 
 * gnutlsを標準で使うようになった
   * tls-program変数で制御する
-  * 証明書のチェックを無視する場合
+  * 証明書のチェックを無視する場合は以下
 ```
 (setq tls-program
  '("gnutls-cli --insecure --x509cafile %t -p %p %h"))
