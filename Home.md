@@ -26,3 +26,20 @@
 
 * 最新のseleniumはstretchのfirefox 52より新しい物を要求する
   * selenium==2.53.2を使うことで解決
+
+## mysql/mariadb
+
+* 事前にバックアップすべき
+  * 事後だったのでjessie lxcコンテナを作って対処
+    * /var/lib/mysqlをコピー
+    * /var/lib/mysql/debian-*.flagを削除
+    * mysql-serverをインストール
+    * mysqldump -u debian-sys-maint -p --single-transaction --all-databases > mysql-backup.sql
+      * 認証情報は/etc/mysql/debian.cnfを参照
+ * postinstに失敗する
+   * postinstのmigrationを使わないようにする
+     * /var/lib/mysqlをリネーム
+     * /etc/mysql/debian.cnfをリネーム
+   * mariadb-server-10.1をインストール
+ * データベースのリストア
+   * mysql -u root < mysql-backup.sql
