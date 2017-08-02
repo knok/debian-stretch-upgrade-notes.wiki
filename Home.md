@@ -40,6 +40,8 @@
    * postinstのmigrationを使わないようにする
      * /var/lib/mysqlをリネーム
      * /etc/mysql/debian.cnfをリネーム
+     * ref: https://askubuntu.com/questions/760724/16-04-upgrade-broke-mysql-server
    * mariadb-server-10.1をインストール
  * データベースのリストア
    * mysql -u root < mysql-backup.sql
+ * ref: https://mariadb.com/kb/en/mariadb/moving-from-mysql-to-mariadb-in-debian-9/
