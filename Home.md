@@ -21,6 +21,8 @@
 * default-ssl.confを直接いじって証明書ファイルを設定していた
   * conffileのoverwriteではまる
   * 本来どう設定すべきか?
+    * README.Debian, wikiにも特に言及がない
+    * conffileの競合解決時に手動で調整するしかなさそう
 
 ## firefox-esr/selenium
 
