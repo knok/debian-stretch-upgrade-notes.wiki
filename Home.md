@@ -14,7 +14,7 @@
 
 * メジャーバージョンが3から4に変わった
   * 受け付ける書式が微妙に変わった
-  * 未解決
+  * 検証中
 
 ## apache2
 
@@ -24,7 +24,7 @@
     * README.Debian, wikiにも特に言及がない
     * conffileの競合解決時に手動で調整するしかなさそう
 
-## firefox-esr/selenium
+## firefox-esr/selenium (python)
 
 * 最新のseleniumはstretchのfirefox 52より新しい物を要求する
   * selenium==2.53.2を使うことで解決
