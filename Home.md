@@ -48,3 +48,9 @@
    * mysql -u root < mysql-backup.sql
    * 一部ユーザはhostが%だったのでuser@localhostを作成、同じパスワードの設定
  * ref: https://mariadb.com/kb/en/mariadb/moving-from-mysql-to-mariadb-in-debian-9/
+
+## git/lessの挙動
+
+ * 環境変数LESSが設定してある時に、カラー出力を解釈するオプションをgitがつけなくなった
+   * 普段はLESS=-iしている(検索をcase insensitiveにする)
+ * git config --global core.pager "less -q -R -i" として.gitconfigに設定することで解決
