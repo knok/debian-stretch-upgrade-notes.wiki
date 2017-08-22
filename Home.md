@@ -56,6 +56,8 @@
    * mysql -u root < mysql-backup.sql
    * 一部ユーザはhostが%だったのでuser@localhostを作成、同じパスワードの設定
  * ref: https://mariadb.com/kb/en/mariadb/moving-from-mysql-to-mariadb-in-debian-9/
+ * /etc/mysql/debian.cnfのユーザー、パスワードを再登録
+   * daily logrotateに失敗していた
 
 ## git/lessの挙動
 
