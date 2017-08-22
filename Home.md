@@ -10,6 +10,14 @@
  '("gnutls-cli --insecure --x509cafile %t -p %p %h"))
 ```
 
+### smtp + starttls
+
+* 送信にはstarttls.elを使うため上記設定は反映されない
+  * starttls-extra-argumentsにオプションを追加する
+```
+(setq starttls-extra-arguments '("--insecure"))
+```
+
 ## iproute2
 
 * メジャーバージョンが3から4に変わった
