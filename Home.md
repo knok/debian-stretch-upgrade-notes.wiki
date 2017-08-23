@@ -64,3 +64,13 @@
  * 環境変数LESSが設定してある時に、カラー出力を解釈するオプションをgitがつけなくなった
    * 普段はLESS=-iしている(検索をcase insensitiveにする)
  * git config --global core.pager "less -q -R -i" として.gitconfigに設定することで解決
+
+## tinyproxy
+
+ * /etc/tinyproxy/tinyproxy.confの修正をしないと起動できない
+   * User, Groupをtinyproxyにする
+```
+User tinyproxy
+Group tinyproxy
+```
+   * 以前はnobodyだったためpidファイルやログが書き込めなくなる
