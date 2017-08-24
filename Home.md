@@ -83,3 +83,6 @@ gpg: signing failed: Inappropriate ioctl for device
 gpg: [stdin]: sign+encrypt failed: Inappropriate ioctl for device
 
 ```
+   * debsign等のコマンド経由だと問題なく
+* gpg-agentでssh-addしたRSA鍵を使ってくれない
+   * ssh-agentの利用で一時対処
