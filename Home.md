@@ -77,7 +77,7 @@ Group tinyproxy
 
 ## GnuPG (2.0 -> 2.1)
 
-* 以下のエラーが出る - 未解決
+* 以下のエラーが出る - 未解決 / 出たり出なかったりする。わからない
 ```
 gpg: signing failed: Inappropriate ioctl for device
 gpg: [stdin]: sign+encrypt failed: Inappropriate ioctl for device
