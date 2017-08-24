@@ -74,3 +74,12 @@ User tinyproxy
 Group tinyproxy
 ```
    * 以前はnobodyだったためpidファイルやログが書き込めなくなる
+
+## GnuPG (2.0 -> 2.1)
+
+* 以下のエラーが出る - 未解決
+```
+gpg: signing failed: Inappropriate ioctl for device
+gpg: [stdin]: sign+encrypt failed: Inappropriate ioctl for device
+
+```
