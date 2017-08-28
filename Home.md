@@ -86,3 +86,11 @@ gpg: [stdin]: sign+encrypt failed: Inappropriate ioctl for device
    * debsign等のコマンド経由だと問題なく
 * gpg-agentでssh-addしたRSA鍵を使ってくれない
    * ssh-agentの利用で一時対処
+
+## php (5.x -> 7.0)
+
+* まずa2enmod php7.0を実行して有効化
+* 必要なモジュールがあればphpenmod mysqli等として有効化
+* 既存のコードを7.0向けに修正する必要があるかもしれない
+* composerを使ってるならアップデート実施
+* dboのmysqlはなくなったのでmysqliを代わりに使う
