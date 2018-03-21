@@ -94,3 +94,8 @@ gpg: [stdin]: sign+encrypt failed: Inappropriate ioctl for device
 * 既存のコードを7.0向けに修正する必要があるかもしれない
 * composerを使ってるならアップデート実施
 * dboのmysqlはなくなったのでmysqliを代わりに使う
+
+# bind9
+
+* なぜかrootで動くようになった
+* /etc/default/bind9のOPTIONS="-u bind"を書いて解決
