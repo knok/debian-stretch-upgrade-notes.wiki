@@ -75,15 +75,17 @@ Group tinyproxy
 ```
    * 以前はnobodyだったためpidファイルやログが書き込めなくなる
 
-## GnuPG (2.0 -> 2.1)
+## GnuPG (2.0 -> 2.1) on tty
 
-* 以下のエラーが出る - 未解決 / 出たり出なかったりする。わからない
+* 以下のエラーが出る - 半解決 / 出たり出なかったりする。わからない
 ```
 gpg: signing failed: Inappropriate ioctl for device
 gpg: [stdin]: sign+encrypt failed: Inappropriate ioctl for device
 
 ```
    * debsign等のコマンド経由だと問題なく
+   * export GPG_TTY=$(tty) することでその仮想端末では動く
+     * screen経由で特定のウィンドウにpinenty-ttyを固定する方法が不明
 * gpg-agentでssh-addしたRSA鍵を使ってくれない
    * ssh-agentの利用で一時対処
 
