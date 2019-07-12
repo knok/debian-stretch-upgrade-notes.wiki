@@ -66,4 +66,4 @@ deb [arch=amd64] http://packages.microsoft.com/repos/vscode stable main
 ## Chromeがやたら重くなる
 
 一部のextentionが原因ぽい。具体的にどのextentionかは判明していないが、整理したら動作した。
-chromeが重すぎてどうにもならない場合はchromiumでログインして不要なものを消す。
+chromeが重すぎてどうにもならない場合はchromiumでログインして不要なものを消す。消さずとも、disableにするだけでも効果ありそう。
