@@ -35,6 +35,32 @@ apt update && apt upgrade
 
 apt full-upgrade
 
+# サードパーティrepoの動作
+
+## Chrome
+問題の方で記述。
+
+```
+source.list.d/google-chrome.list
+deb [arch=amd64] http://dl.google.com/linux/chrome/deb/ stable main
+```
+
+## slack app
+問題なさそう。でもdistributionがjessieなのが気になる。
+
+```
+source.list.d/slack.list
+deb https://packagecloud.io/slacktechnologies/slack/debian/ jessie main
+```
+
+## VS Code
+問題なさそう。stretchの時とURLは同じ。
+
+```
+sources.list.d/vscode.list
+deb [arch=amd64] http://packages.microsoft.com/repos/vscode stable main
+```
+
 # 問題
 
 ## Chromeがやたら重くなる
