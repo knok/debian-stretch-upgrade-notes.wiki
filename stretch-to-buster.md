@@ -34,3 +34,10 @@ apt update && apt upgrade
 ### full-upgrade
 
 apt full-upgrade
+
+# 問題
+
+## Chromeがやたら重くなる
+
+一部のextentionが原因ぽい。具体的にどのextentionかは判明していないが、整理したら動作した。
+chromeが重すぎてどうにもならない場合はchromiumでログインして不要なものを消す。
