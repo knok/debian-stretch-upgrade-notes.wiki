@@ -70,3 +70,9 @@ deb [arch=amd64] http://packages.microsoft.com/repos/vscode stable main
 ## Chromeがやたら重くなる
 
 Nextcloudの拡張Passmanが原因。chromeが重すぎてどうにもならない場合はchromiumでログインして消すかdisable。重いときは反映にしばらく時間がかかるので気をつける。
+
+## python3のバージョンは3.5 -> 3.7となる
+
+### twoot.pyが動かない
+
+patch: https://github.com/wtsnjp/twoot.py/issues/1
