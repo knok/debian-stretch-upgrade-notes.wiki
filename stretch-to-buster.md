@@ -75,4 +75,17 @@ Nextcloudの拡張Passmanが原因。chromeが重すぎてどうにもならな�
 
 ### twoot.pyが動かない
 
-patch: https://github.com/wtsnjp/twoot.py/issues/1
+patch: ~~~https://github.com/wtsnjp/twoot.py/issues/1~~~ mergeされた
+* jsonのpositional argumentでencodingの位置が変わったため
+
+### locale絡みでエラーが出ることがある
+
+例: (munin)
+```
+perl: warning: Setting locale failed.
+perl: warning: Please check that your locale settings:
+        LANGUAGE = (unset),
+        LC_ALL = (unset),
+        LANG = "en_US.UTF-8"
+```
+locale-genを再実行して修正
