@@ -65,6 +65,10 @@ sources.list.d/vscode.list
 deb [arch=amd64] http://packages.microsoft.com/repos/vscode stable main
 ```
 
+# 注意が必要?
+
+docker-ceはbuster公式版があり、third party repoからそちらにアップグレードが行われる。既存のコンテナにどういう影響が出るか(あるいは出ないか)を見守る必要あり。
+
 # 問題
 
 ## Chromeがやたら重くなる
