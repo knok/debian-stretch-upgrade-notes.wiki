@@ -93,3 +93,8 @@ perl: warning: Please check that your locale settings:
         LANG = "en_US.UTF-8"
 ```
 locale-genを再実行して修正
+
+### qemu/libvirtの問題
+
+* 一部ファイルがqemu-system-dataに分かれて、先にインストールが必要な場合がある
+  * ref: https://gns3.com/community/discussion/debian-gns3-qemu-won-t-start-cou
