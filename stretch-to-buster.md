@@ -98,3 +98,9 @@ locale-genを再実行して修正
 
 * 一部ファイルがqemu-system-dataに分かれて、先にインストールが必要な場合がある
   * ref: https://gns3.com/community/discussion/debian-gns3-qemu-won-t-start-cou
+  * 発生するエラー例:
+```
+libvirtd[xxxx]: internal error: qemu unexpectedly closed the monitor: Could not read keymap file: 'en-us'
+libvirtd[xxxx]: internal error: Failed to autostart VM 'xxx-kvm': internal error: qemu unexpectedly closed the monitor: Could not read keymap file: 'ja'
+```
+    * keymapファイルがqemu-system-dataに移動してしまい、読み込みに失敗、結果libvirtdのrestartに失敗してアップグレードを阻害する
