@@ -21,7 +21,9 @@ scriptコマンドを起動して、端末上の入出力をまとめて記録
 
 ### データベースのバックアップ
 
-* mysql: 
+* mysql: see /etc/mysql/debian.cnf
+  * `mysqldump  -u debian-sys-maint -p -x --all-databases > mysql-dump.sql`
+* postgresql
 
 ### サードパーティrepoの一時的な無効化
 
@@ -29,8 +31,6 @@ scriptコマンドを起動して、端末上の入出力をまとめて記録
 
 ### upgrade
 
-* mysql: see /etc/mysql/debian.cnf
-`mysqldump  -u debian-sys-maint -p -x --all-databases > mysql-dump.sql`
 
 apt update && apt upgrade
 
