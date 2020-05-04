@@ -16,7 +16,7 @@ https://www.debian.org/releases/stable/i386/release-notes/ch-upgrading.ja.html#b
 scriptコマンドを起動して、端末上の入出力をまとめて記録
 
 ```
-# script -t 2>~/upgrade-busterstep.time -a ~/upgrade-busterstep.script
+# script -t 2&>~/upgrade-busterstep.time -a ~/upgrade-busterstep.script
 ```
 
 ### サードパーティrepoの一時的な無効化
