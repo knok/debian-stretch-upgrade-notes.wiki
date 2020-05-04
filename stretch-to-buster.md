@@ -19,11 +19,18 @@ scriptコマンドを起動して、端末上の入出力をまとめて記録
 # script -t 2&>~/upgrade-busterstep.time -a ~/upgrade-busterstep.script
 ```
 
+### データベースのバックアップ
+
+* mysql: 
+
 ### サードパーティrepoの一時的な無効化
 
 /etc/apt/sources.list, /etc/apt/sources.list.d/*.list
 
 ### upgrade
+
+* mysql: see /etc/mysql/debian.cnf
+`mysqldump  -u debian-sys-maint -p -x --all-databases > mysql-dump.sql`
 
 apt update && apt upgrade
 
