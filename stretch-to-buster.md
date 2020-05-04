@@ -99,7 +99,7 @@ perl: warning: Please check that your locale settings:
         LC_ALL = (unset),
         LANG = "en_US.UTF-8"
 ```
-locale-genを再実行して修正
+locale-genを再実行して修正/dpkg-reconfigure localesでデフォルトロケールを設定
 
 ### qemu/libvirtの問題
 
