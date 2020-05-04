@@ -111,3 +111,7 @@ libvirtd[xxxx]: internal error: qemu unexpectedly closed the monitor: Could not 
 libvirtd[xxxx]: internal error: Failed to autostart VM 'xxx-kvm': internal error: qemu unexpectedly closed the monitor: Could not read keymap file: 'ja'
 ```
     * keymapファイルがqemu-system-dataに移動してしまい、読み込みに失敗、結果libvirtdのrestartに失敗してアップグレードを阻害する
+
+### easy-rsa
+
+* メジャーバージョンが上がるので挙動が変わる点に注意
