@@ -127,3 +127,10 @@ E: Sub-process returned an error code
 ```
 
 * 対処: apt remove appstreamを実行して無効化しておく
+
+### uim関連
+
+* バグがあり、場合によって失敗する
+  * 最新のproposed-updatesで治っているはず
+  * 一番手っ取り早いのは、アップグレード前にuninstallしてあとから入れる
+  * はまったら/var/lib/dpkg/info/*uim*.prerm 等を編集しエラーを無視して処理を続行させたり、--force-overwriteで移行前パッケージに含まれるファイルを無理やり上書きする等で回避
