@@ -24,6 +24,7 @@ scriptコマンドを起動して、端末上の入出力をまとめて記録
 * mysql: see /etc/mysql/debian.cnf
   * `mysqldump  -u debian-sys-maint -p -x --all-databases > mysql-dump.sql`
 * postgresql
+  * pg_dumpall > pgsql-dump.sql
 
 ### サードパーティrepoの一時的な無効化
 
