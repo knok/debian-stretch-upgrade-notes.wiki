@@ -134,3 +134,9 @@ E: Sub-process returned an error code
   * 最新のproposed-updatesで治っているはず
   * 一番手っ取り早いのは、アップグレード前にuninstallしてあとから入れる
   * はまったら/var/lib/dpkg/info/*uim*.prerm 等を編集しエラーを無視して処理を続行させたり、--force-overwriteで移行前パッケージに含まれるファイルを無理やり上書きする等で回避
+
+### wiliki/gdbm
+
+* new upstreamでgdbmのバイナリ互換性がなくなった模様
+  * schroot環境等でstretchにgauche, gauche-gdbmを入れる
+  * (gosh dbm/dump, gosh dbm/restore で変換する)[https://practical-scheme.net/gauche/man/gauche-refj/Fan-Yong-DBMintahuesu.html#DBM_30c7_30fc_30bf_30d9_30fc_30b9_306e_30c0_30f3_30d7_3068_30ea_30b9_30c8_30a2]
