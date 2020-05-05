@@ -115,3 +115,14 @@ libvirtd[xxxx]: internal error: Failed to autostart VM 'xxx-kvm': internal error
 ### easy-rsa
 
 * メジャーバージョンが上がるので挙動が変わる点に注意
+
+### appstremのエラー
+
+```
+The AppStream system cache was updated, but some errors were detected, which might lead to missing metadata. Refer to the verbose log for more information.
+Reading package lists... Done
+E: Problem executing scripts APT::Update::Post-Invoke-Success 'if /usr/bin/test -w /var/cache/app-info -a -e /usr/bin/appstreamcli; then appstreamcli refresh-cache > /dev/null; fi'
+E: Sub-process returned an error code
+```
+
+* 対処: apt remove appstreamを実行して無効化しておく
