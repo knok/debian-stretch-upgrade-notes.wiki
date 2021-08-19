@@ -8,6 +8,8 @@
 
 ## WSL環境
 
+* まず point release 最新にする
+
 * /etc
   * sudo tar cvf etc.tar.gz /etc
 * /var/lib/dpkg
@@ -15,3 +17,11 @@
 * /var/lib/apt/extended_states 
   * copy
 * dpkg --get-selections '*' > dpkg-selections.txt
+
+* apt-forktracer で非 buster なパッケージを調査、削除
+* 3rd party apt line の不在を確認
+* holdパッケージがないことを確認
+* dpkg --audit
+
+* apt line 変更
+  * [セキュリティの配置変更](https://www.debian.org/releases/bullseye/amd64/release-notes/ch-information.ja.html#security-archive)に注意
