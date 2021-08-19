@@ -33,3 +33,5 @@
 * `apt autoremove`
 * `apt upgrade --without-new-pkgs`
 * `apt full-upgrade`
+  * 特にエラーなし
+* `apt autoremove`
