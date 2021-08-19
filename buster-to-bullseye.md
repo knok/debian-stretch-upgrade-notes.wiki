@@ -25,3 +25,11 @@
 
 * apt line 変更
   * [セキュリティの配置変更](https://www.debian.org/releases/bullseye/amd64/release-notes/ch-information.ja.html#security-archive)に注意
+
+* scriptセッションを開始
+  * `script -t 2>~/upgrade-bullseyestep.time -a ~/upgrade-bullseyestep.script`
+* `apt update`
+* 空き容量確認 `apt -o APT::Get::Trivial-Only=true full-upgrade`
+* `apt autoremove`
+* `apt upgrade --without-new-pkgs`
+* `apt full-upgrade`
