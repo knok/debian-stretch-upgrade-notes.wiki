@@ -36,7 +36,7 @@
   * 特にエラーなし
 * `apt autoremove`
 
-## xps13
+## xps13 (開発機)
 
 * まず point release 最新にする
 * apt-forktracerで非公式debを削除
@@ -68,7 +68,7 @@ deb http://security.debian.org/debian-security/ buster/updates main
   * copy
 * script開始
   * `script -t 2>~/upgrade-bullseyestep.time -a ~/upgrade-bullseyestep.script`
-
+* 
 * apt update
 * `apt -o APT::Get::Trivial-Only=true full-upgrade`
   * 2GB程度必要だった
@@ -76,3 +76,8 @@ deb http://security.debian.org/debian-security/ buster/updates main
 * 「UEFI secure bootがthrid party driverに影響を及ぼすことがある」という旨の警告が出る
   * `Your system has UEFI Secure Boot enabled`
   * `UEFI Secure Boot is not compatible with the use of third-party drivers.`
+  * 一応 secure boot は有効なままにしておいた。問題が起きたら無効にする
+* `sudo apt full-upgrade`
+  * 上書きする conffile:
+    * /etc/ipsec.secrets
+* 完了、エラーは特になし
