@@ -35,3 +35,44 @@
 * `apt full-upgrade`
   * 特にエラーなし
 * `apt autoremove`
+
+## xps13
+
+* まず point release 最新にする
+* apt-forktracerで非公式debを削除
+  * chrome, slack, docker, vs-code等
+* 古い設定ファイルの削除
+  * `sudo find /etc -name '*.dpkg-*' -o -name '*.ucf-*' -o -name '*.merge-error'`
+```
+/etc/bluetooth/proximity.conf.dpkg-remove
+/etc/ca-certificates.conf.dpkg-old
+```
+* thrid party apt lineの除去
+  * sudo vi /etc/apt/sources.list.d/*.list
+  * コメントアウトする
+* sudo dpkg --audit
+* dpkg --get-selections "*" > ~/curr-pkgs.txt
+* dpkg --get-selections | grep 'hold$' (空であることを確認)
+* sudo vi /etc/apt/sources.list
+```
+deb http://deb.debian.org/debian/ bullseye main contrib non-free
+deb-src http://deb.debian.org/debian/ bullseye main contrib non-free
+
+deb http://security.debian.org/debian-security/ buster/updates main
+```
+* /etc
+  * sudo tar cvf etc.tar.gz /etc
+* /var/lib/dpkg
+  * sudo tar cvf var-lib-dpkg.tar.gz /var/lib/dpkg
+* /var/lib/apt/extended_states 
+  * copy
+* script開始
+  * `script -t 2>~/upgrade-bullseyestep.time -a ~/upgrade-bullseyestep.script`
+
+* apt update
+* `apt -o APT::Get::Trivial-Only=true full-upgrade`
+  * 2GB程度必要だった
+* `sudo apt upgrade --without-new-pkgs``
+* 「UEFI secure bootがthrid party driverに影響を及ぼすことがある」という旨の警告が出る
+  * `Your system has UEFI Secure Boot enabled`
+  * `UEFI Secure Boot is not compatible with the use of third-party drivers.`
