@@ -2,7 +2,7 @@
 
 ## 基本
 
-https://www.debian.org/releases/stable/i386/release-notes/ch-upgrading.ja.html#backup
+https://www.debian.org/releases/buster/amd64/release-notes/index.ja.html
 
 ### バックアップをとる
 
