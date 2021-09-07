@@ -140,3 +140,8 @@ E: Sub-process returned an error code
 * new upstreamでgdbmのバイナリ互換性がなくなった模様
   * schroot環境等でstretchにgauche, gauche-gdbmを入れる
   * (gosh dbm/dump, gosh dbm/restore で変換する)[https://practical-scheme.net/gauche/man/gauche-refj/Fan-Yong-DBMintahuesu.html#DBM_30c7_30fc_30bf_30d9_30fc_30b9_306e_30c0_30f3_30d7_3068_30ea_30b9_30c8_30a2]
+
+### dbus
+
+ヘッドレス環境で sudo が妙に遅い問題が発生し、その原因は dbus との通信でタイムアウトに5秒ほどかかっていた。
+dbusをとりあえず止めることで遅くならなくなった。
