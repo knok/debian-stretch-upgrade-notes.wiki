@@ -94,3 +94,7 @@ deb http://security.debian.org/debian-security/ buster/updates main
 * 3rd party apt line remove
 * apt line to bullseye
 * security: deb https://deb.debian.org/debian-security bullseye-security main contrib
+* apt upgrade
+* apt full-upgrade
+* apt autoremove
+* 通常の手順でdocker-ceを入れる https://docs.docker.com/engine/install/debian/
