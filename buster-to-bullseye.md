@@ -6,6 +6,11 @@
   * [amd64](https://www.debian.org/releases/bullseye/amd64/release-notes/)
     * [アップグレード手順](https://www.debian.org/releases/bullseye/amd64/release-notes/ch-upgrading.ja.html)
 
+## 目についた点
+
+* postgresql-common
+  * 古いサーバ、クライアントがインストールされているとその旨の警告がある
+
 ## WSL環境
 
 * まず point release 最新にする
@@ -86,4 +91,6 @@ deb http://security.debian.org/debian-security/ buster/updates main
 
 * point release upgrade
 * apt-forktracerを入れる
-* 
+* 3rd party apt line remove
+* apt line to bullseye
+* security: deb https://deb.debian.org/debian-security bullseye-security main contrib
