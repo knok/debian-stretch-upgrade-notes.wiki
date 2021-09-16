@@ -101,6 +101,10 @@ deb http://security.debian.org/debian-security/ buster/updates main
 
 ## sb2 (docker-ce, nvidia)
 
+削除すべきもの
+* nvidia-driver 
+* nvidia-kernel-dkms
+
 ### conffile
 
 * /etc/ipsec.secrets
