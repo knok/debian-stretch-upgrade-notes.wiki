@@ -98,3 +98,7 @@ deb http://security.debian.org/debian-security/ buster/updates main
 * apt full-upgrade
 * apt autoremove
 * 通常の手順でdocker-ceを入れる https://docs.docker.com/engine/install/debian/
+
+## sb2 (docker-ce, nvidia)
+
+* /etc/ipsec.secrets
