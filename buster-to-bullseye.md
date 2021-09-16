@@ -101,4 +101,7 @@ deb http://security.debian.org/debian-security/ buster/updates main
 
 ## sb2 (docker-ce, nvidia)
 
+### conffile
+
 * /etc/ipsec.secrets
+* /etc/systemd/logind.conf
