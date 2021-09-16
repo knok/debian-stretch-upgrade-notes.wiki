@@ -101,11 +101,28 @@ deb http://security.debian.org/debian-security/ buster/updates main
 
 ## sb2 (docker-ce, nvidia)
 
-削除すべきもの
+### 削除すべきもの
+
+* surfece specific kernel
 * nvidia-driver 
 * nvidia-kernel-dkms
+* code
+* google-chrome-stable
 
 ### conffile
 
 * /etc/ipsec.secrets
-* /etc/systemd/logind.conf
+* /etc/systemd/logind.conf0
+
+### 入れ直し
+
+* docker
+  * https://docs.docker.com/engine/install/debian/
+* nvidia, cuda
+  * https://wiki.debian.org/NvidiaGraphicsDrivers
+  * non-free経由で入る
+*  cudnn
+  * https://blog.d-and-j.net/deep-learning/2021/03/24/tensorflow-debian-11.html
+  * https://developer.nvidia.com/rdp/cudnn-archive
+* vscode
+* chrome
