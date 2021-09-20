@@ -13,6 +13,9 @@
 * mgag200 (drm)
   * 4.9.0 kernelでは動いていたが5.10.0で画面が表示されない問題に遭遇
   * カーネルパラメータに `nomodeset` を追加しvgaで動作させて回避
+* drbd
+  * 影響のあるノードすべてが立ち上がった状態でないと service drbd start がされない
+  * buster, bullseyeでdrbdのメジャーバージョンは変わっていない
 
 ## WSL環境
 
