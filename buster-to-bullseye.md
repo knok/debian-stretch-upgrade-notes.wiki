@@ -27,6 +27,7 @@
   * sudo tar cvf var-lib-dpkg.tar.gz /var/lib/dpkg
 * /var/lib/apt/extended_states 
   * copy
+  * sudo cp /var/lib/apt/extended_states .
 * dpkg --get-selections '*' > dpkg-selections.txt
 
 * apt-forktracer で非 buster なパッケージを調査、削除
@@ -36,7 +37,7 @@
 
 * apt line 変更
   * [セキュリティの配置変更](https://www.debian.org/releases/bullseye/amd64/release-notes/ch-information.ja.html#security-archive)に注意
-
+  * `deb https://deb.debian.org/debian-security bullseye-security main contrib`
 * scriptセッションを開始
   * `script -t 2>~/upgrade-bullseyestep.time -a ~/upgrade-bullseyestep.script`
 * `apt update`
