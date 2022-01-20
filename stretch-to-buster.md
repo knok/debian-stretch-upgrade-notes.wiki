@@ -145,3 +145,7 @@ E: Sub-process returned an error code
 
 ヘッドレス環境で sudo が妙に遅い問題が発生し、その原因は dbus との通信でタイムアウトに5秒ほどかかっていた。
 dbusをとりあえず止めることで遅くならなくなった。
+
+### fml
+
+既にサポート対象外ではあるが、libperl4-corelibs-perlを入れることでlocaltime.plが使えるようになり、コントロールメッセージが扱えるようになる。
