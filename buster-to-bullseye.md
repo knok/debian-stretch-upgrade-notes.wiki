@@ -133,3 +133,11 @@ deb http://security.debian.org/debian-security/ buster/updates main
   * https://developer.nvidia.com/rdp/cudnn-archive
 * vscode
 * chrome
+
+# db backup
+
+* postgresl
+  * `sudo -u postgres pg_dumpall -f dump.sql -U postgres`
+* mysql
+  * `mysqldump -u debian-sys-maint -p --single-transaction --all-databases > mysql-backup.sql`
+    * 認証情報は/etc/mysql/debian.cnfを参照
