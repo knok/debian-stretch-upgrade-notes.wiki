@@ -16,6 +16,8 @@
 * drbd
   * 影響のあるノードすべてが立ち上がった状態でないと service drbd start がされない
   * buster, bullseyeでdrbdのメジャーバージョンは変わっていない
+* apache, php
+  * `a2enmod php7.4` として新しいモジュールを有効化する必要がある
 
 ## WSL環境
 
