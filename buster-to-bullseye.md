@@ -18,6 +18,10 @@
   * buster, bullseyeでdrbdのメジャーバージョンは変わっていない
 * apache, php
   * `a2enmod php7.4` として新しいモジュールを有効化する必要がある
+* perl
+  * 変数が定義されているかどうかの判断構文 `defined %var` 等が使えなくなった
+    * ref: https://perldoc.jp/docs/perl/5.22.0/perl5220delta.pod#defined40-64array41-32and32defined40-37hash41-32are32now32fatal32errors
+    * `if (defined %var)` -> `if (%var)` 等書き換える
 
 ## WSL環境
 
