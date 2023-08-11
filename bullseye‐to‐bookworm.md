@@ -23,3 +23,8 @@
     * ディスク容量の余裕があることを確認
   * `apt upgrade --without-new-pkgs`
     * 最小限のアップグレード
+  * `apt full-upgrade`
+    * 完全なアップグレード
+
+## トラブルメモ
+
