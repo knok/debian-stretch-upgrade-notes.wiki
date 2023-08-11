@@ -19,7 +19,7 @@
     * 入れ忘れると最悪動かないハードウェアが出る
 * アップグレード作業
   * script コマンドで作業記録をとること推奨
-　* `apt update`
+  * `apt update`
     * ディスク容量の余裕があることを確認
   * `apt upgrade --without-new-pkgs`
     * 最小限のアップグレード
