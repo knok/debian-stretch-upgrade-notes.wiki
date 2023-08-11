@@ -29,3 +29,5 @@
 ## トラブルメモ
 
 * /bin に/usr/bin と同じ名前のファイルがあると usrmergeでこける
+* ca-certitication-java周りで依存関係でこけた
+  * 一度removeして入れなおした
