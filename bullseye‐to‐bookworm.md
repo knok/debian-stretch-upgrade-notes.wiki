@@ -35,7 +35,7 @@
 ### mailman3/mailman3-web
 
 現象としては以下と同じ
-https://groups.google.com/g/linux.debian.bugs.dist/c/uG0E9zI52ys?pli=1
+https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1041496
 
 警告メールが１分おきにくる
 <detials>
