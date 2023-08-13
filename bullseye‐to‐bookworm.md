@@ -34,8 +34,24 @@
 
 ### mailman3/mailman3-web
 
-減少としては以下と同じ
+現象としては以下と同じ
 https://groups.google.com/g/linux.debian.bugs.dist/c/uG0E9zI52ys?pli=1
+
+警告メールが１分おきにくる
+<detials>
+
+```
+/usr/lib/python3/dist-packages/django_q/conf.py:139: UserWarning: Retry and timeout are misconfigured. Set retry larger\ than timeout,
+        failure to do so will cause the tasks to be retriggered before completion.
+        See https://django-q.readthedocs.io/en/latest/configure.html#retry for details.
+  warn(
+System check identified some issues:
+
+WARNINGS:
+django_mailman3.MailDomain: (models.W042) Auto-created primary key used when not defining a primary key type, by defaul\t 'django.db.models.AutoField'.
+        HINT: Configure the DEFAULT_AUTO_FIELD setting or the DjangoMailman3Config.default_auto_field attribute to poin\t to a subclass of AutoField, e.g. 'django.db.models.BigAutoField'.
+```
+</details>
 
 #### 対応
 
@@ -53,3 +69,6 @@ Q_CLUSTER = {
 * migraion実行
   * `sudo -u www-data /usr/share/mailman3-web/manage.py makemigrations`
   * `sudo -u www-data /usr/share/mailman3-web/manage.py migrate`
+* サービス再起動
+  * sudo service mailman3 restart
+  * sudo service mailman3-web restart
