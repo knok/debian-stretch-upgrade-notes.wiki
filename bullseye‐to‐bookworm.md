@@ -72,3 +72,7 @@ Q_CLUSTER = {
 * サービス再起動
   * sudo service mailman3 restart
   * sudo service mailman3-web restart
+
+### wordpress
+
+何かしらトラブルがあったらまずはプラグインを疑う
