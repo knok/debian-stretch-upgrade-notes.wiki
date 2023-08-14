@@ -147,3 +147,8 @@ deb http://security.debian.org/debian-security/ buster/updates main
 * mysql
   * `mysqldump -u debian-sys-maint -p --single-transaction --all-databases > mysql-backup.sql`
     * 認証情報は/etc/mysql/debian.cnfを参照
+
+# docker-ce周り
+
+* docker exportで大事なイメージをダンプ
+* dpkg-repack で docker-ce, docker-ce-cli のパッケージ deb を残しておく
