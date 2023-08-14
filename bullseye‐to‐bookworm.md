@@ -76,3 +76,7 @@ Q_CLUSTER = {
 ### wordpress
 
 何かしらトラブルがあったらまずはプラグインを疑う
+
+### aufs
+
+もうちゃんとビルドできないので aufs-dkms はremoveすべき
