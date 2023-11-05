@@ -80,3 +80,11 @@ Q_CLUSTER = {
 ### aufs
 
 もうちゃんとビルドできないので aufs-dkms はremoveすべき
+
+### emacs (28.2)
+
+* Wanderlustを使っていていて時々 `error in process ...` 等が出て動作しなくなる (Ctrl-G で止めると全体が死ぬ)
+  * [同種の報告がMewでもある](https://groups.google.com/g/mew-ja/c/oN924UHMJd4)
+* 対応方法は native compile を wl で無効にする
+  * 設定ファイルに `(setq native-comp-deferred-compilation nil)` を追加
+  * すでにコンパイル済みの ~/.emacs.d/eln-cache/28.2-*/wl-*.eln を削除
