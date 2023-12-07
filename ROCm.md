@@ -9,6 +9,8 @@
 * rocm-smi
 * rocminfo
 * rocm-device-libs
+* hipcc
+* 
 
 # reference
 
