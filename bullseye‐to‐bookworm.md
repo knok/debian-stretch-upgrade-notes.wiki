@@ -73,6 +73,18 @@ Q_CLUSTER = {
   * sudo service mailman3 restart
   * sudo service mailman3-web restart
 
+#### mailman3-web
+
+現象は https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1000810 と同じ。
+
+```
+apt remove mailman3-web
+apt autoremove
+apt install mailman3-full
+```
+
+で直った(DBや設定は消さない)
+
 ### wordpress
 
 何かしらトラブルがあったらまずはプラグインを疑う
