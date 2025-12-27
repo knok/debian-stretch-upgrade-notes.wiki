@@ -31,3 +31,25 @@ Signed-By: /usr/share/keyrings/debian-archive-keyring.gpg
 ```
   - ファイル使用量を確認 `apt -o APT::Get::Trivial-Only=true full-upgrade`
   - 最小限更新 `apt upgrade --without-new-pkgs`
+  - すべて更新 `apt full-upgrade`
+
+
+### 個別メモ
+
+- putia
+  - 途中で apt full-upgrade が終了
+```
+ create mode 100644 xdg/autostart/polkit-mate-authentication-agent-1.desktop
+ delete mode 100644 xdg/menus/kinfocenter.menu
+ create mode 100644 xdg/menus/plasma-applications.menu
+E: Sub-process /usr/bin/dpkg returned an error code (1)
+```
+  - apt-get -f upgrade で処理を再開
+```
+Autoinstall of module px4_drv/0.2.1 for kernel 6.12.57+deb13-amd64 (x86_64)
+Building module(s)...(bad exit status: 2)
+Failed command:
+cd ./driver; make KVER=6.12.57+deb13-amd64 px4_drv.ko
+```
+  - pt3/px4 dkmsがこけていた -> /var/lib/dkms から削除して再度 -f upgrade
+
