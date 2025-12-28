@@ -53,3 +53,22 @@ cd ./driver; make KVER=6.12.57+deb13-amd64 px4_drv.ko
 ```
   - pt3/px4 dkmsがこけていた -> /var/lib/dkms から削除して再度 -f upgrade
 
+- mailman3
+  - mailman3-web のマイグレーションでこけた
+```
+# cd /usr/share/mailman3-web
+# python3 /usr/share/mailman3-web/manage.py makemigrations --merge
+Merging django_mailman3
+  Branch 0003_auto_20230813_0609
+    - Alter field id on maildomain
+    - Alter field id on profile
+  Branch 0003_sessions
+    - Raw Python operation
+
+Merging will only work if the operations printed above do not conflict
+with each other (working on different fields or models)
+Should these migration branches be merged? [y/N] y
+
+Created new merge migration /usr/lib/python3/dist-packages/django_mailman3/migrations/0004_merge_0003_auto_20230813_0609_0003_sessions.py
+
+```
