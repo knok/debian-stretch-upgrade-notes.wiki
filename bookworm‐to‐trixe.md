@@ -56,6 +56,25 @@ cd ./driver; make KVER=6.12.57+deb13-amd64 px4_drv.ko
 - mailman3
   - mailman3-web のマイグレーションでこけた
 ```
+mailman3-web (0+20240312-1) を設定しています ...
+dbconfig-common: writing config to /etc/dbconfig-common/mailman3-web.conf
+CommandError: Conflicting migrations detected; multiple leaf nodes in the migration graph: (0003_auto_20230813_0609, 0003_sessions in django_mailman3).
+To fix them run 'python manage.py makemigrations --merge'
+dpkg: パッケージ mailman3-web の処理中にエラーが発生しました (--configure):
+ installed mailman3-web package post-installation script subprocess returned error exit status 1
+dpkg: 依存関係の問題により mailman3-full の設定ができません:
+ mailman3-full は以下に依存 (depends) します: mailman3-web ...しかし:
+  パッケージ mailman3-web はまだ設定されていません。
+
+dpkg: パッケージ mailman3-full の処理中にエラーが発生しました (--configure):
+ 依存関係の問題 - 設定を見送ります
+処理中にエラーが発生しました:
+ mailman3-web
+ mailman3-full
+E: Sub-process /usr/bin/dpkg returned an error code (1)
+```
+
+```
 # cd /usr/share/mailman3-web
 # python3 /usr/share/mailman3-web/manage.py makemigrations --merge
 Merging django_mailman3
