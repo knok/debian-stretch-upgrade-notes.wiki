@@ -91,6 +91,25 @@ Should these migration branches be merged? [y/N] y
 Created new merge migration /usr/lib/python3/dist-packages/django_mailman3/migrations/0004_merge_0003_auto_20230813_0609_0003_sessions.py
 
 ```
+  - mailman の問題
+    - https://www.mail-archive.com/debian-bugs-dist@lists.debian.org/msg2049821.html
+    - robot detection のファイルが古くて警告が出る
+```
+> /usr/lib/python3/dist-packages/robot_detection.py:13: SyntaxWarning: invalid 
+> escape sequence '\-'
+>   'google\-sitemaps',
+> /usr/lib/python3/dist-packages/robot_detection.py:27: SyntaxWarning: invalid 
+> escape sequence '\/'
+>   '^voyager\/',
+> /usr/lib/python3/dist-packages/robot_detection.py:34: SyntaxWarning: invalid 
+> escape sequence '\-'
+>   'fast\-webcrawler',
+> /usr/lib/python3/dist-packages/robot_detection.py:35: SyntaxWarning: invalid 
+> escape sequence '\-'
+>   'ia_archiver\-web\.archive\.org', # Must be before ia_archiver to avoid 
+> confusion with alexa
+```
+    - 
 
 - sakura
   - ichinga2
