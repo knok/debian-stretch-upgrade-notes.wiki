@@ -109,7 +109,7 @@ Created new merge migration /usr/lib/python3/dist-packages/django_mailman3/migra
 >   'ia_archiver\-web\.archive\.org', # Must be before ia_archiver to avoid 
 > confusion with alexa
 ```
-    - 
+    - メールと同様 "/etc/cron.d/mailman3-web" を維持って stderr 出力を /dev/null に出すよう修正
 
 - sakura
   - ichinga2
