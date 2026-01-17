@@ -91,3 +91,7 @@ Should these migration branches be merged? [y/N] y
 Created new merge migration /usr/lib/python3/dist-packages/django_mailman3/migrations/0004_merge_0003_auto_20230813_0609_0003_sessions.py
 
 ```
+
+- sakura
+  - ichinga2
+    - 依存関係解消に失敗、apt --fix-broken install で解消
