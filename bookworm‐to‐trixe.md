@@ -95,3 +95,11 @@ Created new merge migration /usr/lib/python3/dist-packages/django_mailman3/migra
 - sakura
   - ichinga2
     - 依存関係解消に失敗、apt --fix-broken install で解消
+  - lxcfs
+    - アップグレード時にエラー
+```
+dpkg: アーカイブ /var/cache/apt/archives/lxcfs_6.0.4-1+deb13u1_amd64.deb の処理 中にエラーが発生しました (--unpack):
+ unable to stat './var/lib/lxcfs' (which was about to be installed): 通信端点が 
+```
+    - lxcfs が止まって /var/lib/lxcfs にアクセスできなくなったのが原因
+    - umount -l /var/lib/lxcfs して再実行
